@@ -1,0 +1,18 @@
+logging:
+  pattern:
+    console: null
+
+spring:
+  application:
+    name: "@project.name@"
+    version: "@project.version@"
+
+  output:
+    ansi:
+      enabled: always
+
+  shell:
+    theme:
+      name: dark
+    history:
+      name: yshell-history
